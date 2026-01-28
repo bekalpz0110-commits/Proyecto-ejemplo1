@@ -1,0 +1,27 @@
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center; /* centro horizontal */
+  align-items: flex-start;     /* centro vertical */
+  background-color: rgb(120, 56, 56);
+  font-family: 'Times New Roman', Times, serif;
+}
+
+/* Menú */
+nav ul {
+  list-style: none;   /* quita los puntos */
+  display: flex;      /* menú horizontal */
+  gap: 25px;          /* espacio entre botones */
+}
+
+/* Links como botones */
+nav a {
+  text-decoration: none;
+  color: white;
+  background-color: rgb(0, 0, 0);
+  padding: 12px 25px;
+  border-radius: 6px;
+  font-size: 18px;
+  transition: background-color 0.3s ease;
+}
+
